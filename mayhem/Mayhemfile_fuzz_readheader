@@ -1,0 +1,9 @@
+project: savantenvs/corehttp
+target: fuzz_readheader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_readheader/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_readheader
+    libfuzzer: true
+    timeout: 5
